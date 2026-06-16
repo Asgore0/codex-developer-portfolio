@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="A compact portfolio project for demonstrating Codex-style development workflows."
+    />
+    <title>Codex Developer Portfolio</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="app-header">
+      <a class="brand" href="#top" aria-label="Codex Developer Portfolio home">
+        <span class="brand-mark">C</span>
+        <span>Codex Developer Portfolio</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#workflow">Workflow</a>
+        <a href="#projects">Projects</a>
+        <a href="#quality">Quality</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">AI-native engineering sample</p>
+          <h1>Building useful software with calm, inspectable agent workflows.</h1>
+          <p class="lead">
+            This project demonstrates how I structure Codex-assisted development:
+            clear intent, small verified changes, readable implementation notes,
+            and a product surface that can be reviewed quickly.
+          </p>
+          <div class="hero-actions" aria-label="Project actions">
+            <a class="button primary" href="#projects">View sample work</a>
+            <a class="button secondary" href="https://github.com/" rel="noreferrer">GitHub profile</a>
+          </div>
+        </div>
+
+        <aside class="status-panel" aria-label="Project readiness summary">
+          <div class="status-row">
+            <span>Repo readiness</span>
+            <strong>Application-ready</strong>
+          </div>
+          <div class="status-row">
+            <span>Stack</span>
+            <strong>HTML, CSS, JS</strong>
+          </div>
+          <div class="status-row">
+            <span>Focus</span>
+            <strong>Codex workflows</strong>
+          </div>
+        </aside>
+      </section>
+
+      <section class="section" id="workflow">
+        <div class="section-heading">
+          <p class="eyebrow">Workflow</p>
+          <h2>How I work with coding agents</h2>
+        </div>
+        <div class="workflow-grid">
+          <article class="card">
+            <span class="card-number">01</span>
+            <h3>Frame the product goal</h3>
+            <p>
+              I start by turning loose ideas into user outcomes, constraints,
+              and a narrow first deliverable that can be reviewed.
+            </p>
+          </article>
+          <article class="card">
+            <span class="card-number">02</span>
+            <h3>Let the codebase speak</h3>
+            <p>
+              I inspect files, tests, conventions, and existing design language
+              before changing behavior or inventing new abstractions.
+            </p>
+          </article>
+          <article class="card">
+            <span class="card-number">03</span>
+            <h3>Ship in verified steps</h3>
+            <p>
+              I keep changes scoped, run relevant checks, and summarize the
+              impact so another developer can trust the diff.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section project-section" id="projects">
+        <div class="section-heading">
+          <p class="eyebrow">Sample project</p>
+          <h2>Agent workflow board</h2>
+          <p>
+            A tiny interactive board for planning Codex work. Add a task,
+            choose its stage, and keep the surface focused on execution.
+          </p>
+        </div>
+
+        <form class="task-form" id="task-form">
+          <label>
+            Task
+            <input
+              id="task-title"
+              name="title"
+              maxlength="64"
+              placeholder="Example: Add README deployment notes"
+              required
+            />
+          </label>
+          <label>
+            Stage
+            <select id="task-stage" name="stage">
+              <option value="plan">Plan</option>
+              <option value="build">Build</option>
+              <option value="verify">Verify</option>
+            </select>
+          </label>
+          <button class="button primary" type="submit">Add task</button>
+        </form>
+
+        <div class="board" id="board" aria-live="polite"></div>
+      </section>
+
+      <section class="section" id="quality">
+        <div class="section-heading">
+          <p class="eyebrow">Quality</p>
+          <h2>What this repo is meant to show</h2>
+        </div>
+        <div class="quality-list">
+          <div>
+            <h3>Readable scope</h3>
+            <p>Small project surface, clear purpose, and no hidden dependency setup.</p>
+          </div>
+          <div>
+            <h3>Reviewable code</h3>
+            <p>Plain browser APIs, semantic markup, responsive layout, and documented intent.</p>
+          </div>
+          <div>
+            <h3>Applicant signal</h3>
+            <p>A concrete artifact that explains how I would use Codex in real projects.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>Built as a Codex developer application sample.</span>
+      <a href="#top">Back to top</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
